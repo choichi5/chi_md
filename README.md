@@ -2,6 +2,12 @@
 
 AI 에이전트와 일할 때 **문제 정의 → 방법 비교 → 단계별 구현·검증 → 자동 기록·커밋 → 인수인계** 흐름을 따르게 하는 마크다운 지침 + Agent Skills 6개. 코드는 없고 `.md` 파일만 있다.
 
+## 🏆 SK HYNIX AI HACKATHON 2026 — TOP 200 Finalist
+
+두 차례의 예선을 거쳐 **SK하이닉스 AI 해커톤 2026** 본선(TOP 200)에 진출했습니다 (2026.11.11).
+
+<img src="./assets/2026-sk-hynix-ai-hackathon-finalist.jpg" alt="SK HYNIX AI HACKATHON 2026 본선 참여증서 및 메달" width="480" />
+
 ## ⚡ 설치 (작업할 저장소 루트에서, 두 줄)
 ```bash
 git clone --depth 1 https://github.com/choichi5/chi_md.git /tmp/chi_md
